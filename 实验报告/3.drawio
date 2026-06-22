@@ -1,0 +1,131 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="第 1 页" id="tmct75l_Ieg2X3xAbUCN">
+    <mxGraphModel dx="1783" dy="1878" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-102" value="&lt;b&gt;CBAM结构&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;align=center;" vertex="1" parent="1">
+          <mxGeometry x="50" y="-770" width="960" height="870" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-95" value="计算空间权重" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="290" y="-260" width="700" height="340" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-92" value="计算通道权重" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="582" y="-660" width="390" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-76" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-42" target="u-3PvZW1O1-yLD7DR9At-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-42" target="u-3PvZW1O1-yLD7DR9At-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-42" target="u-3PvZW1O1-yLD7DR9At-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-42" value="输入特征x" style="whiteSpace=wrap;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="80.5" y="-744" width="132" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-90" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-43" target="u-3PvZW1O1-yLD7DR9At-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-43" value="保存residual原始特征" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="-560" width="132" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-44" target="u-3PvZW1O1-yLD7DR9At-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-44" value="全局平均池" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="583" y="-643" width="140" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-45" target="u-3PvZW1O1-yLD7DR9At-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-45" value="全局最大池" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="820" y="-643" width="140" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-46" value="1×1Conv瓶颈层" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="682" y="-543" width="168" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-47" value="Sigmoid→通道权重" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="682" y="-453" width="168" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-48" target="u-3PvZW1O1-yLD7DR9At-49">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-82" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-48" target="u-3PvZW1O1-yLD7DR9At-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-48" value="x = x * 通道权重" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="682" y="-365.5" width="168" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-49" target="u-3PvZW1O1-yLD7DR9At-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-49" value="通道求均值" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="567" y="-190" width="156" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-50" target="u-3PvZW1O1-yLD7DR9At-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-50" value="通道求最大值" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="800" y="-190" width="172" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-51" target="u-3PvZW1O1-yLD7DR9At-53">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-51" value="通道拼接" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="304" y="-190" width="176" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-52" target="u-3PvZW1O1-yLD7DR9At-51">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="766" y="74" />
+              <mxPoint x="510" y="74" />
+              <mxPoint x="510" y="-210" />
+              <mxPoint x="392" y="-210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-52" value="7×7卷积" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="707.5" width="117" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-53" target="u-3PvZW1O1-yLD7DR9At-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-53" value="Sigmoid→空间权重" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="304" y="-97" width="176" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-91" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-54" target="u-3PvZW1O1-yLD7DR9At-55">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-54" value="x = x × 空间权重" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="304" width="176" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-75" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-55" target="u-3PvZW1O1-yLD7DR9At-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-96" value="增强病灶，抑制无用特征" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="u-3PvZW1O1-yLD7DR9At-75">
+          <mxGeometry x="-0.2208" y="5" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-55" value="⊕残差求和" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="80.5" y="-390" width="132" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-56" value="模块输出" style="whiteSpace=wrap;strokeWidth=2;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="80.5" y="40" width="132" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-62" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-46" target="u-3PvZW1O1-yLD7DR9At-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u-3PvZW1O1-yLD7DR9At-63" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="u-3PvZW1O1-yLD7DR9At-47" target="u-3PvZW1O1-yLD7DR9At-48">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
